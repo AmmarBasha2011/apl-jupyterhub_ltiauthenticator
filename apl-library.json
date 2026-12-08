@@ -1,0 +1,20 @@
+{
+  "name": "jupyterhub_ltiauthenticator",
+  "package": "jupyterhub-ltiauthenticator",
+  "version": "1.0.0",
+  "title": "مكتبة jupyterhub_ltiauthenticator للغة APL",
+  "description": "مكتبة ltiauthenticator للغة APL. كلمات عربية للغة APL تلف حزمة ltiauthenticator.",
+  "entry": "jupyterhub_ltiauthenticator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyterhub-ltiauthenticator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyterhub_ltiauthenticator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyterhub_ltiauthenticator"
+}
