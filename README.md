@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jupyterhub_ltiauthenticator للغة APL
 
 مكتبة ltiauthenticator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ltiauthenticator`.
